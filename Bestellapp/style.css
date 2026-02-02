@@ -1,0 +1,209 @@
+header {
+  background: #ff9d00;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 75px;
+  padding: 0 20px;
+}
+.header-logo-small {
+  height: 40px;
+}
+.menu-icon-desktop {
+  height: 30px;
+  filter: brightness(0) invert(1);
+}
+
+.hero-section {
+  height: 350px;
+  position: relative;
+  margin-bottom: 70px;
+}
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.profile-logo {
+  width: 120px;
+  height: 120px;
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid white;
+  border-radius: 50%;
+  background: white;
+}
+
+.restaurant-info {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+}
+.category-slider-wrapper {
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 100;
+  border-bottom: 1px solid #ddd;
+}
+.category-slider {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  overflow-x: auto;
+}
+.category-slider a {
+  background: #f0f0f0;
+  padding: 8px 18px;
+  border-radius: 20px;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.category-banner {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.main-layout {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  align-items: flex-start;
+}
+.menu-list {
+  flex: 1;
+}
+
+.basket-sticky {
+  position: sticky;
+  top: 80px;
+  width: 350px;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.basket-items-scrollarea {
+  max-height: 320px;
+  overflow-y: auto;
+  margin: 15px 0;
+}
+
+.basket-item {
+  position: relative;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+.basket-icon-btn {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+}
+.top-delete-icon {
+  position: absolute;
+  top: 10px;
+  right: 0;
+  width: 16px;
+  height: 16px;
+  opacity: 0.5;
+}
+
+.order-btn {
+  width: 100%;
+  background: #e76c1f;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+footer {
+  background: #e65c00;
+  color: white;
+  margin-top: 40px;
+}
+.footer-inner {
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  font-size: 14px;
+}
+
+.mobile-navbar {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: white;
+  border-top: 1px solid #ddd;
+  justify-content: space-around;
+  padding: 10px;
+  z-index: 200;
+}
+.nav-icon img {
+  width: 24px;
+  height: 24px;
+}
+
+
+.basket-icon-container {
+  position: relative;
+  display: inline-block;
+}
+.basket-badge {
+  position: absolute;
+  top: -5px;
+  right: -8px;
+  background-color: #e76c1f;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid white;
+}
+.d-none {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .basket-sticky {
+    display: none;
+  }
+  .mobile-navbar {
+    display: flex;
+  }
+  .menu-icon-desktop {
+    display: none;
+  }
+}
+
+dialog {
+  border: none;
+  border-radius: 15px;
+  padding: 20px;
+  margin: auto;
+  width: 90%;
+  max-width: 450px;
+}
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.7);
+}

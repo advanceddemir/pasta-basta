@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="./assets/icons/favicon.png" />
+    <title>Pasta & Basta | Dein Lieferservice</title>
+    <link rel="stylesheet" href="standard.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="./scripts/data.js" defer></script>
+    <script src="./scripts/templates.js" defer></script>
+    <script src="./scripts/script.js" defer></script>
+  </head>
+  <body onload="init()">
+    <header class="full-width">
+      <div class="header-inner main-content">
+        <img
+          src="./assets/img/restaurant-logo.png"
+          alt="Logo"
+          class="header-logo-small"
+        />
+        <img
+          src="./assets/img/dehaze.png"
+          class="menu-icon-desktop cursor"
+          alt="Menu"
+        />
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="hero-section">
+        <img src="./assets/img/hero-pasta.jpg" class="hero-img" alt="Hero" />
+        <img
+          src="./assets/img/restaurant-logo.png"
+          class="profile-logo"
+          alt="Logo"
+        />
+      </section>
+
+      <section class="restaurant-info">
+        <h1>Pasta & Basta</h1>
+        <div class="rating">⭐⭐⭐⭐⭐ (4.8)</div>
+        <p>Lieferung: 2,50 € • Min. 15,00 € • 20-40 Min.</p>
+      </section>
+
+      <nav class="category-slider-wrapper">
+        <div class="category-slider">
+          <a href="#Pasta">Pasta</a>
+          <a href="#Pizza">Pizza</a>
+          <a href="#Salate">Salate</a>
+        </div>
+      </nav>
+
+      <div class="main-layout">
+        <div id="menu-container" class="menu-list"></div>
+        <aside id="basket-container" class="basket-sticky"></aside>
+      </div>
+    </main>
+
+    <footer class="full-width">
+      <div class="footer-inner main-content">
+        <p>&copy; 2025 Pasta & Basta</p>
+        <span class="cursor">Imprint</span>
+        <span class="cursor">Cookie Preferences</span>
+      </div>
+    </footer>
+
+    <nav class="mobile-navbar">
+      <div class="nav-icon"><img src="./assets/img/home.png" alt="Home" /></div>
+      <div class="nav-icon"><img src="./assets/img/user.png" alt="User" /></div>
+      <div class="nav-icon basket-icon-container" onclick="openMobileBasket()">
+        <img src="./assets/img/basket.png" alt="Basket" />
+        <div id="basket-badge-mobile" class="basket-badge d-none">0</div>
+      </div>
+      <div class="nav-icon">
+        <img src="./assets/img/dehaze.png" alt="Menu" />
+      </div>
+    </nav>
+
+    <div id="mobile-basket-btn-container"></div>
+    <dialog id="orderDialog"></dialog>
+  </body>
+</html>

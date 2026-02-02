@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+
+body {
+  background-color: #f7f7f7;
+}
+
+
+.full-width {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+
+.main-content {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+button,
+.cursor,
+.add-btn,
+.nav-icon img,
+.top-delete-icon,
+.basket-icon-btn {
+  cursor: pointer;
+  user-select: none;
+}
